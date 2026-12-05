@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Simon Handyman | Building, Tiling, Renovations and Irrigation</title>
+  <meta name="description" content="Simon Handyman builds from the ground to the roof. Tiling, renovations and complete irrigation systems. Send your plans or photos on WhatsApp for a quote.">
+
+  <!--
+    Before publishing, confirm the business details and check that all six project photos load.
+  -->
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Barlow:wght@400;500;600&display=swap">
+
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-LHV1MDYR6N"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-LHV1MDYR6N');
+  </script>
+
+  <style>
+    :root {
+      --ink: #0f1f2b;
+      --steel: #1d3a4f;
+      --concrete: #ece7dd;
+      --paper: #faf8f4;
+      --sun: #f2b705;
+      --text: #16222b;
+      --muted: #56646f;
+      --line: #d4cdbf;
+      --display: "Anton", Impact, "Arial Narrow", sans-serif;
+      --body: "Barlow", system-ui, -apple-system, "Segoe UI", Arial, sans-serif;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: var(--body);
+      font-size: 17px;
+      line-height: 1.6;
+      color: var(--text);
+      background: var(--paper);
+      padding-bottom: 76px; /* room for the phone bar */
+    }
+    a { color: inherit; }
+    :focus-visible { outline: 3px solid var(--sun); outline-offset: 3px; }
+    .wrap { max-width: 1060px; margin: 0 auto; padding: 0 20px; }
+    h1, h2, h3 { font-family: var(--display); font-weight: 400; text-transform: uppercase; letter-spacing: .02em; line-height: 1.05; margin: 0; text-wrap: balance; }
+
+    /* top bar */
+    .topbar { background: var(--ink); color: #fff; }
+    .topbar .wrap { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 6px 24px; padding-top: 14px; padding-bottom: 14px; }
+    .brand { font-family: var(--display); font-size: 24px; letter-spacing: .04em; text-transform: uppercase; text-decoration: none; }
+    .brand span { color: var(--sun); }
+    .nav { display: flex; flex-wrap: wrap; gap: 4px 22px; font-weight: 600; font-size: 15px; }
+    .nav a { text-decoration: none; color: #d6dde2; }
+    .nav a:hover { color: var(--sun); }
+
+    /* buttons */
+    .btn { display: inline-block; text-decoration: none; font-weight: 600; font-size: 17px; padding: 13px 24px; border: 2px solid transparent; }
+    .btn-sun { background: var(--sun); color: var(--ink); }
+    .btn-sun:hover { background: #ffc72a; }
+    .btn-ghost { border-color: #fff; color: #fff; }
+    .btn-ghost:hover { background: #fff; color: var(--ink); }
+    .btn-dark { background: var(--ink); color: #fff; }
+    .btn-dark:hover { background: var(--steel); }
+
+    /* hero */
+    .hero { background: var(--ink); color: #fff; padding: 48px 0 0; overflow: hidden; }
+    .hero .wrap { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, .9fr); gap: 32px; align-items: end; }
+    .eyebrow { font-weight: 600; font-size: 14px; letter-spacing: .14em; text-transform: uppercase; color: var(--sun); margin: 0 0 14px; }
+    .hero h1 { font-size: clamp(48px, 9vw, 96px); margin-bottom: 18px; }
+    .hero h1 em { font-style: normal; color: var(--sun); }
+    .hero p.lead { font-size: 20px; color: #cdd7dd; max-width: 30em; margin: 0 0 28px; }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; padding-bottom: 48px; }
+    .hero-art { align-self: end; }
+    .hero-art svg { display: block; width: 100%; height: auto; }
+
+    /* sections */
+    section { padding: 64px 0; }
+    .sec-head { max-width: 40em; margin-bottom: 36px; }
+    .sec-head h2 { font-size: clamp(34px, 6vw, 52px); margin-bottom: 10px; }
+    .sec-head p { margin: 0; color: var(--muted); }
+
+    /* ground to roof sequence */
+    .build { background: var(--concrete); }
+    .stack { list-style: none; margin: 0; padding: 0; display: grid; gap: 0; max-width: 760px; }
+    .stack li { display: grid; grid-template-columns: 64px minmax(0, 1fr); gap: 0 18px; padding: 20px 0; border-top: 1px solid var(--line); }
+    .stack li:last-child { border-bottom: 1px solid var(--line); }
+    .level { font-family: var(--display); font-size: 40px; color: var(--steel); line-height: 1; }
+    .stack h3 { font-size: 26px; margin-bottom: 4px; }
+    .stack p { margin: 0; color: var(--muted); }
+    .stack-note { max-width: 760px; margin: 18px 0 0; font-size: 15px; color: var(--muted); }
+
+    /* extra services */
+    .extras { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 20px; }
+    .extra { background: #fff; border: 1px solid var(--line); padding: 26px; }
+    .extra h3 { font-size: 28px; margin-bottom: 8px; }
+    .extra p { margin: 0 0 14px; color: var(--muted); }
+    .extra ul { margin: 0; padding-left: 20px; }
+    .extra li { margin-bottom: 4px; }
+
+    /* gallery */
+    .gallery-section { background: var(--ink); color: #fff; }
+    .gallery-section .sec-head p { color: #b4c0c8; }
+    .gallery { display: grid; grid-template-columns: repeat(auto-fill, minmax(160px, 1fr)); gap: 10px; }
+    .gallery img { width: 100%; aspect-ratio: 1 / 1; object-fit: cover; display: block; background: var(--steel); }
+    .gallery-empty { border: 2px dashed #3d5a6e; padding: 32px 24px; max-width: 560px; }
+    .gallery-empty p { margin: 0 0 16px; color: #cdd7dd; }
+
+    /* quote steps */
+    .steps { list-style: none; counter-reset: s; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 24px; }
+    .steps li { counter-increment: s; border-top: 4px solid var(--ink); padding-top: 14px; }
+    .steps li::before { content: "Step " counter(s); display: block; font-size: 13px; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; color: var(--muted); margin-bottom: 4px; }
+    .steps strong { font-family: var(--display); font-weight: 400; font-size: 26px; text-transform: uppercase; display: block; line-height: 1.1; margin-bottom: 6px; }
+    .steps span { color: var(--muted); }
+
+    /* contact */
+    .contact { background: var(--sun); color: var(--ink); }
+    .contact h2 { font-size: clamp(36px, 7vw, 60px); margin-bottom: 12px; }
+    .contact p { margin: 0 0 24px; max-width: 34em; font-size: 19px; }
+    .contact-actions { display: flex; flex-wrap: wrap; gap: 12px; }
+    .contact-line { margin-top: 24px; font-weight: 600; }
+
+    footer { background: var(--ink); color: #aab7bf; padding: 24px 0; font-size: 14px; }
+
+    /* sticky phone bar */
+    .bar { position: fixed; left: 0; right: 0; bottom: 0; z-index: 20; display: grid; grid-template-columns: 1fr 1fr; background: var(--ink); border-top: 3px solid var(--sun); padding-bottom: env(safe-area-inset-bottom, 0px); }
+    .bar a { text-align: center; text-decoration: none; font-weight: 600; padding: 15px 8px; color: #fff; }
+    .bar a:first-child { background: var(--sun); color: var(--ink); }
+
+    @media (max-width: 820px) {
+      .hero .wrap { grid-template-columns: minmax(0, 1fr); }
+      .hero-actions { padding-bottom: 28px; }
+      .hero-art { max-width: 440px; }
+      section { padding: 48px 0; }
+    }
+    @media (min-width: 821px) {
+      body { padding-bottom: 0; }
+      .bar { display: none; }
+    }
+    @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+  </style>
+</head>
+<body>
+
+  <header class="topbar">
+    <div class="wrap">
+      <a class="brand" href="#top">Simon <span>Handyman</span></a>
+      <nav class="nav" aria-label="Main">
+        <a href="#services">Services</a>
+        <a href="#work">Our work</a>
+        <a href="#quote">Get a quote</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+
+    <section class="hero" style="padding-bottom:0">
+      <div class="wrap">
+        <div>
+          <p class="eyebrow">Building &middot; Tiling &middot; Renovations &middot; Irrigation</p>
+          <h1>From the ground <em>to the roof.</em></h1>
+          <p class="lead">One builder for the whole job. We build from the foundation up, lay your tiles, renovate your home and install complete irrigation systems.</p>
+          <div class="hero-actions">
+            <a class="btn btn-sun" href="https://wa.me/27747564906?text=Hi%2C%20I%20would%20like%20a%20quote%20for%20a%20building%20job." target="_blank" rel="noopener">Get a quote on WhatsApp</a>
+            <a class="btn btn-ghost" href="tel:+27747564906">Call +27 74 756 4906</a>
+          </div>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <svg viewBox="0 0 480 360" xmlns="http://www.w3.org/2000/svg" role="img">
+            <!-- roof -->
+            <polygon points="70,150 240,40 410,150" fill="none" stroke="#f2b705" stroke-width="8" stroke-linejoin="round"/>
+            <line x1="130" y1="112" x2="130" y2="150" stroke="#f2b705" stroke-width="8"/>
+            <!-- walls -->
+            <rect x="96" y="150" width="288" height="150" fill="none" stroke="#ffffff" stroke-width="6"/>
+            <!-- door and window -->
+            <rect x="136" y="206" width="56" height="94" fill="#1d3a4f" stroke="#ffffff" stroke-width="4"/>
+            <rect x="262" y="190" width="84" height="58" fill="#1d3a4f" stroke="#ffffff" stroke-width="4"/>
+            <line x1="304" y1="190" x2="304" y2="248" stroke="#ffffff" stroke-width="3"/>
+            <!-- tiles on floor -->
+            <g stroke="#7d93a3" stroke-width="2">
+              <line x1="96" y1="276" x2="384" y2="276"/>
+              <line x1="156" y1="276" x2="156" y2="300"/><line x1="216" y1="276" x2="216" y2="300"/>
+              <line x1="276" y1="276" x2="276" y2="300"/><line x1="336" y1="276" x2="336" y2="300"/>
+            </g>
+            <!-- foundation and ground -->
+            <rect x="80" y="300" width="320" height="22" fill="#f2b705"/>
+            <line x1="20" y1="322" x2="460" y2="322" stroke="#ffffff" stroke-width="6"/>
+            <g stroke="#7d93a3" stroke-width="3" stroke-linecap="round">
+              <line x1="30" y1="342" x2="70" y2="342"/><line x1="130" y1="342" x2="190" y2="342"/>
+              <line x1="260" y1="342" x2="320" y2="342"/><line x1="400" y1="342" x2="450" y2="342"/>
+            </g>
+            <!-- irrigation spray -->
+            <g stroke="#7fc6ff" stroke-width="4" stroke-linecap="round" fill="none">
+              <path d="M430 318 Q440 292 452 280"/><path d="M430 318 Q446 300 466 296"/><path d="M430 318 Q434 288 428 270"/>
+            </g>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <section class="build" id="services">
+      <div class="wrap">
+        <div class="sec-head">
+          <h2>One team, ground to roof</h2>
+          <p>A building goes up in this order. We handle every stage, so you deal with one person from the first brick to the last tile.</p>
+        </div>
+        <ol class="stack">
+          <li><span class="level">01</span><div><h3>Foundations and groundwork</h3><p>Setting out, digging and pouring the base that the whole building stands on.</p></div></li>
+          <li><span class="level">02</span><div><h3>Walls and structure</h3><p>Brickwork, columns, slabs and plastering to take the building up to full height.</p></div></li>
+          <li><span class="level">03</span><div><h3>Roof</h3><p>Roof structure and covering, finished so the building is dry and sealed.</p></div></li>
+          <li><span class="level">04</span><div><h3>Tiling and finishes</h3><p>Floor and wall tiles laid straight, with clean edges and even joints.</p></div></li>
+        </ol>
+        <p class="stack-note">Wording on this page can be changed to match exactly what Simon does at each stage.</p>
+      </div>
+    </section>
+
+    <section>
+      <div class="wrap">
+        <div class="sec-head">
+          <h2>More ways we can help</h2>
+          <p>Already have a building? We also work on existing homes and gardens.</p>
+        </div>
+        <div class="extras">
+          <article class="extra">
+            <h3>Renovations</h3>
+            <p>Bring an old or damaged home back to a good condition.</p>
+            <ul>
+              <li>Repairs and upgrades</li>
+              <li>New floors and walls</li>
+              <li>Extra rooms and changes to layout</li>
+            </ul>
+          </article>
+          <article class="extra">
+            <h3>Complete irrigation systems</h3>
+            <p>Water your garden or property properly, from planning to the last sprinkler.</p>
+            <ul>
+              <li>Planning the layout</li>
+              <li>Pipes, fittings and sprinklers</li>
+              <li>Full installation</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="gallery-section" id="work">
+      <div class="wrap">
+        <div class="sec-head">
+          <h2>Our work</h2>
+          <p>Photos of finished jobs.</p>
+        </div>
+        <div id="gallery" class="gallery"></div>
+      </div>
+    </section>
+
+    <section id="quote">
+      <div class="wrap">
+        <div class="sec-head">
+          <h2>How to get a quote</h2>
+          <p>It takes three steps and you don't pay to ask.</p>
+        </div>
+        <ol class="steps">
+          <li><strong>Message us</strong><span>Send your plans, photos or a short description of the job on WhatsApp.</span></li>
+          <li><strong>We look at the site</strong><span>We check the work on the ground so the price is based on what is really there.</span></li>
+          <li><strong>You get a price</strong><span>You receive the quote and can decide in your own time.</span></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <div class="wrap">
+        <h2>Ready to start building?</h2>
+        <p>Send us a message with what you need built, tiled, renovated or watered. We will reply with the next step.</p>
+        <div class="contact-actions">
+          <a class="btn btn-dark" href="https://wa.me/27747564906?text=Hi%2C%20I%20would%20like%20a%20quote%20for%20a%20building%20job." target="_blank" rel="noopener">WhatsApp us</a>
+          <a class="btn btn-ghost" style="border-color:#0f1f2b;color:#0f1f2b" href="tel:+27747564906">Call +27 74 756 4906</a>
+        </div>
+        <p class="contact-line">Phone and WhatsApp: +27 74 756 4906</p>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="wrap">&copy; 2026 Simon Handyman. Building, tiling, renovations and irrigation.</div>
+  </footer>
+
+  <div class="bar">
+    <a href="https://wa.me/27747564906?text=Hi%2C%20I%20would%20like%20a%20quote%20for%20a%20building%20job." target="_blank" rel="noopener">WhatsApp</a>
+    <a href="tel:+27747564906">Call now</a>
+  </div>
+
+  <script>
+    // PROJECT PHOTOS: add one line per photo, for example:
+    // { src: "https://i.postimg.cc/xxxxxxx/photo.jpg", alt: "Tiled bathroom floor" },
+    var PHOTOS = [
+      { src: "https://i.postimg.cc/qB1x6RkT/IMG-20261204-WA0017.jpg", alt: "Simon Handyman project photo 1" },
+      { src: "https://i.postimg.cc/cJGRGtcG/IMG-20261204-WA0018.jpg", alt: "Simon Handyman project photo 2" },
+      { src: "https://i.postimg.cc/HxpbVGRs/IMG-20261204-WA0013.jpg", alt: "Simon Handyman project photo 3" },
+      { src: "https://i.postimg.cc/1XFFd9NK/IMG-20261204-WA0016.jpg", alt: "Simon Handyman project photo 4" },
+      { src: "https://i.postimg.cc/FFk0zxn3/IMG-20261204-WA0015.jpg", alt: "Simon Handyman project photo 5" },
+      { src: "https://i.postimg.cc/gjgCfWFJ/IMG-20261204-WA0014.jpg", alt: "Simon Handyman project photo 6" }
+    ];
+
+    var gallery = document.getElementById('gallery');
+    if (PHOTOS.length) {
+      PHOTOS.forEach(function (p) {
+        var img = document.createElement('img');
+        img.src = p.src; img.alt = p.alt || 'Simon Handyman project'; img.loading = 'lazy';
+        gallery.appendChild(img);
+      });
+    } else {
+      gallery.className = 'gallery-empty';
+      gallery.innerHTML = '<p>Photos of our latest jobs are on the way. Send us a message to see recent work.</p>' +
+        '<a class="btn btn-sun" href="https://wa.me/27747564906?text=Hi%2C%20please%20send%20me%20photos%20of%20your%20recent%20work." target="_blank" rel="noopener">Ask for photos on WhatsApp</a>';
+    }
+
+    // Count taps on WhatsApp and phone links in Google Analytics
+    document.addEventListener('click', function (e) {
+      var link = e.target.closest && e.target.closest('a[href*="wa.me"], a[href^="tel:"]');
+      if (!link || typeof gtag !== 'function') return;
+      gtag('event', link.href.indexOf('tel:') === 0 ? 'call_click' : 'whatsapp_click', {
+        link_text: (link.textContent || '').trim(),
+        page_path: location.pathname,
+        transport_type: 'beacon'
+      });
+    });
+  </script>
+
+</body>
+</html>
